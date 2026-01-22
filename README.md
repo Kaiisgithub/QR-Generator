@@ -241,14 +241,6 @@ composer install
 - QR content is properly escaped
 - Upload folder is isolated
 
-## Browser Support
-
-- Chrome 90+
-- Firefox 88+
-- Safari 14+
-- Edge 90+
-- Mobile browsers (iOS/Android)
-
 ## Contributing
 
 Contributions are welcome! Feel free to:
